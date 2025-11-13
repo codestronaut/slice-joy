@@ -1,0 +1,122 @@
+[
+  {
+    "image": "margherita",
+    "imageDetail": "margherita-detail",
+    "name": "Margherita",
+    "description": "Classic Neapolitan pizza with tomato sauce, mozzarella, and fresh basil — symbolizing Italy’s colors.",
+    "location": "Antica Pizzeria Brandi, Naples, Italy",
+    "lat": 40.8366,
+    "long": 14.2466,
+    "isVegan": false,
+    "isVegetarian": true,
+    "isSpicy": false
+  },
+  {
+    "image": "pepperoni",
+    "imageDetail": "pepperoni-detail",
+    "name": "Pepperoni",
+    "description": "Italian-American favorite topped with spicy cured pepperoni slices and melted cheese.",
+    "location": "Lower Manhattan, New York City, USA",
+    "lat": 40.7220,
+    "long": -73.9985,
+    "isVegan": false,
+    "isVegetarian": false,
+    "isSpicy": true
+  },
+  {
+    "image": "hawaiian",
+    "imageDetail": "hawaiian-detail",
+    "name": "Hawaiian",
+    "description": "Invented in Canada — sweet pineapple and savory ham combine for a bold twist on tradition.",
+    "location": "Satellite Restaurant, Chatham, Ontario, Canada",
+    "lat": 42.4058,
+    "long": -82.1860,
+    "isVegan": false,
+    "isVegetarian": false,
+    "isSpicy": false
+  },
+  {
+    "image": "bbq-chicken",
+    "imageDetail": "bbq-chicken-detail",
+    "name": "BBQ Chicken",
+    "description": "Grilled chicken, red onions, cilantro, and barbecue sauce on a crispy crust.",
+    "location": "California Pizza Kitchen, Los Angeles, USA",
+    "lat": 34.0522,
+    "long": -118.2437,
+    "isVegan": false,
+    "isVegetarian": false,
+    "isSpicy": false
+  },
+  {
+    "image": "veggie",
+    "imageDetail": "veggie-detail",
+    "name": "Veggie",
+    "description": "Colorful mix of bell peppers, mushrooms, onions, olives, and spinach on a tomato base.",
+    "location": "Naples, Italy",
+    "lat": 40.8359,
+    "long": 14.2488,
+    "isVegan": true,
+    "isVegetarian": true,
+    "isSpicy": false
+  },
+  {
+    "image": "white-pizza",
+    "imageDetail": "white-pizza-detail",
+    "name": "White Pizza",
+    "description": "No-tomato pizza topped with creamy garlic sauce, ricotta, and mozzarella — also called Pizza Bianca.",
+    "location": "New York City, USA",
+    "lat": 40.7128,
+    "long": -74.0060,
+    "isVegan": false,
+    "isVegetarian": true,
+    "isSpicy": false
+  },
+  {
+    "image": "buffalo",
+    "imageDetail": "buffalo-detail",
+    "name": "Buffalo Chicken",
+    "description": "Spicy buffalo-sauce pizza with grilled chicken, mozzarella, and a drizzle of ranch.",
+    "location": "Buffalo, New York, USA",
+    "lat": 42.8864,
+    "long": -78.8784,
+    "isVegan": false,
+    "isVegetarian": false,
+    "isSpicy": true
+  },
+  {
+    "image": "meat-lovers",
+    "imageDetail": "meat-lovers-detail",
+    "name": "Meat Lovers",
+    "description": "Loaded with pepperoni, sausage, ham, and bacon — a hearty American classic.",
+    "location": "Chandler, Arizona, USA",
+    "lat": 33.3062,
+    "long": -111.8413,
+    "isVegan": false,
+    "isVegetarian": false,
+    "isSpicy": false
+  },
+  {
+    "image": "quattro-formaggi",
+    "imageDetail": "quattro-formaggi-detail",
+    "name": "Quattro Formaggi",
+    "description": "Italian four-cheese pizza featuring mozzarella, gorgonzola, parmesan, and ricotta.",
+    "location": "Rome, Lazio, Italy",
+    "lat": 41.9028,
+    "long": 12.4964,
+    "isVegan": false,
+    "isVegetarian": true,
+    "isSpicy": false
+  },
+  {
+    "image": "neapolitan",
+    "imageDetail": "neapolitan-detail",
+    "name": "Neapolitan",
+    "description": "Authentic soft-crust pizza from Naples with San Marzano tomatoes, mozzarella, and basil.",
+    "location": "Naples, Italy",
+    "lat": 40.8359,
+    "long": 14.2488,
+    "isVegan": false,
+    "isVegetarian": true,
+    "isSpicy": false
+  }
+]
